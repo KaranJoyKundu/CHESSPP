@@ -1,0 +1,9 @@
+/build/
+*.exe
+*.o
+*.tmp
+saves/*.sav
+saves/*.pgn
+saves/*.fen
+saves/scoreboard.txt
+games/*.pgn

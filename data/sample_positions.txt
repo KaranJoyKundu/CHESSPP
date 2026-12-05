@@ -1,0 +1,11 @@
+# Example FEN positions. Use main menu option 4 (Load FEN) or /setfen inside a game.
+# Standard start:
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+# Kings and rooks; both sides can castle:
+r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1
+# En passant available for White (exd6):
+4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1
+# Promotion race:
+4k3/P7/8/8/8/8/p7/4K3 w - - 0 1
+# Back-rank mate in one (Ra8#):
+6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1
